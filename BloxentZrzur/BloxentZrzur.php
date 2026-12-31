@@ -25,7 +25,7 @@ use Paymenter\Extensions\Others\BloxentZrzur\Models\Role;
 #[ExtensionMeta(
     name: 'Zrzur Bot',
     description: 'Your shop in your Zrzur server: roles for customers, news for the team, bills and tickets answered in the chat.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-zrzur',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIzOCIgeT0iMTAiIHdpZHRoPSI4MiIgaGVpZ2h0PSI1NiIgcng9IjE2IiBmaWxsPSIjNTc1MTk5Ii8+PHBhdGggZD0iTTEwMCA2MlY4MUw3OCA2MloiIGZpbGw9IiM1NzUxOTkiIHN0cm9rZT0iIzU3NTE5OSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PG1hc2sgaWQ9InoiPjxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMiIgeT0iMzQiIHdpZHRoPSI5MiIgaGVpZ2h0PSI3MCIgcng9IjIyIiBmaWxsPSIjMDAwIi8+PC9tYXNrPjxnIG1hc2s9InVybCgjeikiPjwvZz48cmVjdCB4PSI4IiB5PSI0MiIgd2lkdGg9IjgyIiBoZWlnaHQ9IjU2IiByeD0iMTYiIGZpbGw9IiNGMkFCNjIiLz48cGF0aCBkPSJNMjggOTRWMTEzTDUwIDk0WiIgZmlsbD0iI0YyQUI2MiIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIzMSIgY3k9IjcwIiByPSI2IiBmaWxsPSIjN0E0QTFDIi8+PGNpcmNsZSBjeD0iNDkiIGN5PSI3MCIgcj0iNiIgZmlsbD0iIzdBNEExQyIvPjxjaXJjbGUgY3g9IjY3IiBjeT0iNzAiIHI9IjYiIGZpbGw9IiM3QTRBMUMiLz48L3N2Zz4=',
